@@ -1,221 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>BUDH India — Educational Search Engine for Students</title>
-
-    <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="css/style.css">
-    <meta name="google-site-verification" content="VbziZRiK5AK1BBrZsmTxDH356sVE6JzWfYvID8cbB9I" />
-    <meta name="description"
-      content="BUDH India is a free educational search engine helping Indian students discover textbooks, scholarships, previous year question papers, Olympiads, courses and learning resources.">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#163B69">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Budh India">
+  <meta name="description" content="BUDH India is a free educational search engine helping Indian students discover textbooks, scholarships, previous year question papers, Olympiads, courses and learning resources.">
+  <title>BUDH India — Educational Search Engine for Students</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pwa.css">
+  <meta name="google-site-verification" content="VbziZRiK5AK1BBrZsmTxDH356sVE6JzWfYvID8cbB9I">
 </head>
-
 <body>
-
-    <!-- ================= NAVIGATION ================= -->
-
-    <header class="top-nav">
-
-        <nav>
-
-            <a href="pages/about.html">About</a>
-            <a href="pages/sources.html">Sources</a>
-            <a href="pages/contribute.html">Contribute</a>
-
-        </nav>
-
-    </header>
-
-
-
-    <!-- ================= HERO ================= -->
-
-    <main>
-
-        <section class="hero">
-
-            <img
-                src="assets/logo.png"
-                alt="BUDH Logo"
-                class="main-logo"
-            >
-
-            <h1>BUDH</h1>
-
-            <p class="tagline">
-                Knowledge belongs to everyone.
-            </p>
-
-
-
-            <!-- ================= SEARCH ================= -->
-
-            <div class="search-container">
-
-                <div class="search-box">
-
-                    <input
-                        type="text"
-                        id="searchInput"
-                        placeholder="Search books, scholarships, exams..."
-                        autocomplete="off"
-                    >
-
-                    <button id="searchBtn">
-                        Search
-                    </button>
-
-                </div>
-
-                <div
-                    id="suggestions"
-                    class="suggestions"
-                ></div>
-
-            </div>
-
-
-
-            <!-- ================= RESULTS ================= -->
-
-            <div
-                id="results"
-                class="results"
-            ></div>
-
-        </section>
-
-
-
-        <!-- ================= QUICK LINKS ================= -->
-
-        <section class="quick-links">
-
-            <div class="card">
-
-                <div class="icon">📚</div>
-
-                <h3>Books</h3>
-
-                <p>NCERT, reference books and eBooks</p>
-
-            </div>
-
-
-
-            <div class="card">
-
-                <div class="icon">🎓</div>
-
-                <h3>Scholarships</h3>
-
-                <p>Government & Private Opportunities</p>
-
-            </div>
-
-
-
-            <div class="card">
-
-                <div class="icon">📄</div>
-
-                <h3>PYQs</h3>
-
-                <p>Previous Year Question Papers</p>
-
-            </div>
-
-
-
-            <div class="card">
-
-                <div class="icon">📰</div>
-
-                <h3>Updates</h3>
-
-                <p>Latest Education News</p>
-
-            </div>
-
-
-
-            <div class="card">
-
-                <div class="icon">🏆</div>
-
-                <h3>Olympiads</h3>
-
-                <p>Competition Resources</p>
-
-            </div>
-
-
-
-            <div class="card">
-
-                <div class="icon">💻</div>
-
-                <h3>Resources</h3>
-
-                <p>Free Tools & Learning Material</p>
-
-            </div>
-
-            
-
-        </section>
-
-        <section class="budh-about">
-    <p>
-        <strong>BUDH India</strong> is a free educational search engine created
-        to make learning resources easier to find. Discover textbooks,
-        previous year question papers, scholarships, courses, Olympiads,
-        and more — all in one place.
-    </p>
-</section>
-
-
-    </main>
-
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer>
-
-        <p>Made with ❤️ for every student.</p>
-
-        <p>Knowledge belongs to everyone.</p>
-
-        <p>Made By Prince Verma</p>
-
-    </footer>
-
-
-
-    <!-- ================= JAVASCRIPT ================= -->
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "BUDH India",
-  "alternateName": "BUDH",
-  "url": "https://budh-india.netlify.app/"
-}
-</script>
-
-    <script src="js/loader.js"></script>
-    <script src="js/providers/openLibrary.js"></script>
-    <script src="js/providers/googleSearch.js"></script>
-    <script src="js/app.js"></script>
-
+  <header class="top-nav">
+    <nav aria-label="Main navigation">
+      <a href="pages/about.html">About</a>
+      <a href="pages/sources.html">Sources</a>
+      <a href="pages/contribute.html">Contribute</a>
+      <a href="pages/install.html">Install app</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="assets/logo.png" alt="BUDH Logo" class="main-logo">
+      <h1>BUDH</h1>
+      <p class="tagline">Knowledge belongs to everyone.</p>
+      <div class="search-container">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Search books, scholarships, exams..." autocomplete="off">
+          <button id="searchBtn">Search</button>
+        </div>
+        <div id="suggestions" class="suggestions"></div>
+      </div>
+      <div id="results" class="results"></div>
+    </section>
+
+    <section class="quick-links">
+      <div class="card"><div class="icon">📚</div><h3>Books</h3><p>NCERT, reference books and eBooks</p></div>
+      <div class="card"><div class="icon">🎓</div><h3>Scholarships</h3><p>Government &amp; Private Opportunities</p></div>
+      <div class="card"><div class="icon">📄</div><h3>PYQs</h3><p>Previous Year Question Papers</p></div>
+      <div class="card"><div class="icon">📰</div><h3>Updates</h3><p>Latest Education News</p></div>
+      <div class="card"><div class="icon">🏆</div><h3>Olympiads</h3><p>Competition Resources</p></div>
+      <div class="card"><div class="icon">💻</div><h3>Resources</h3><p>Free Tools &amp; Learning Material</p></div>
+    </section>
+
+    <section class="budh-about">
+      <p><strong>BUDH India</strong> is a free educational search engine created to make learning resources easier to find. Discover textbooks, previous year question papers, scholarships, courses, Olympiads, and more — all in one place.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ for every student.</p>
+    <p>Knowledge belongs to everyone.</p>
+    <p>Made By Prince Verma</p>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "BUDH India",
+    "alternateName": "BUDH",
+    "url": "https://budh-india.netlify.app/"
+  }
+  </script>
+  <script src="js/loader.js"></script>
+  <script src="js/providers/openLibrary.js"></script>
+  <script src="js/providers/googleSearch.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pwa.js"></script>
 </body>
-
 </html>
